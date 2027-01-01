@@ -1,0 +1,24 @@
+{
+  "name": "hozo",
+  "displayName": "hozo（8体の開発チーム）",
+  "description": "8体のエージェントで、選ぶ・設計・作る・確認・入れるの24手順を進める。プロジェクトごとの違いは .claude/hozo.md に書く。pstack が必要。",
+  "author": {
+    "name": "abc123931"
+  },
+  "keywords": [
+    "agents",
+    "workflow",
+    "review",
+    "pstack",
+    "ael",
+    "tla"
+  ],
+  "dependencies": [
+    {
+      "name": "pstack",
+      "marketplace": "hozo"
+    }
+  ],
+  "homepage": "https://github.com/abc123931/hozo",
+  "repository": "https://github.com/abc123931/hozo"
+}
