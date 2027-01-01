@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="428" viewBox="0 0 680 428" role="img" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP','Noto Sans CJK JP','Yu Gothic',Meiryo,sans-serif">
+<title>同じ間違いを減らすしくみ（その場・週1回・月1回）</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M2 1L8 5L2 9" fill="none" stroke="#6e7781" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect width="680" height="428" fill="#ffffff"/>
+<rect x="30" y="8" width="624" height="92" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/>
+<text font-size="14" font-weight="600" fill="#1f2328" x="44" y="33.0" text-anchor="start">いつもの開発（25手順）</text>
+<rect x="44" y="46" width="98" height="38" rx="8" fill="#eceef1" stroke="#7d8590"/>
+<text font-size="14" font-weight="600" fill="#33393f" x="93.0" y="70.0" text-anchor="middle">1 選ぶ</text>
+<path stroke="#6e7781" stroke-width="1.5" fill="none" d="M143 65H163" marker-end="url(#a)"/>
+<rect x="166" y="46" width="98" height="38" rx="8" fill="#eceef1" stroke="#7d8590"/>
+<text font-size="14" font-weight="600" fill="#33393f" x="215.0" y="70.0" text-anchor="middle">2 設計</text>
+<path stroke="#6e7781" stroke-width="1.5" fill="none" d="M265 65H285" marker-end="url(#a)"/>
+<rect x="288" y="46" width="98" height="38" rx="8" fill="#eceef1" stroke="#7d8590"/>
+<text font-size="14" font-weight="600" fill="#33393f" x="337.0" y="70.0" text-anchor="middle">3 作る</text>
+<path stroke="#6e7781" stroke-width="1.5" fill="none" d="M387 65H407" marker-end="url(#a)"/>
+<rect x="410" y="46" width="98" height="38" rx="8" fill="#eceef1" stroke="#7d8590"/>
+<text font-size="14" font-weight="600" fill="#33393f" x="459.0" y="70.0" text-anchor="middle">4 確認</text>
+<path stroke="#6e7781" stroke-width="1.5" fill="none" d="M509 65H529" marker-end="url(#a)"/>
+<rect x="532" y="46" width="98" height="38" rx="8" fill="#eceef1" stroke="#7d8590"/>
+<text font-size="14" font-weight="600" fill="#33393f" x="581.0" y="70.0" text-anchor="middle">5 入れる</text>
+<rect x="30" y="136" width="200" height="200" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/>
+<text font-size="14" font-weight="600" fill="#1f2328" x="44" y="162.0" text-anchor="start">その場で</text>
+<rect x="242" y="136" width="200" height="200" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/>
+<text font-size="14" font-weight="600" fill="#1f2328" x="256" y="162.0" text-anchor="start">週1回</text>
+<rect x="454" y="136" width="200" height="200" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/>
+<text font-size="14" font-weight="600" fill="#1f2328" x="468" y="162.0" text-anchor="start">月1回</text>
+<path stroke="#6e7781" stroke-width="1.5" fill="none" d="M130 101V133" marker-end="url(#a)"/>
+<path stroke="#6e7781" stroke-width="1.5" fill="none" d="M342 101V133" marker-end="url(#a)"/>
+<rect x="42" y="178" width="176" height="44" rx="8" fill="#fce4ee" stroke="#c2427c"/>
+<text font-size="14" font-weight="600" fill="#74173f" x="130.0" y="205.0" text-anchor="middle">同じ間違いが2回目</text>
+<path stroke="#6e7781" stroke-width="1.5" fill="none" d="M130 223V255" marker-end="url(#a)"/>
+<rect x="42" y="258" width="176" height="58" rx="8" fill="#dff5ee" stroke="#1f8a70"/>
+<text font-size="14" font-weight="600" fill="#0b4f3f" x="130.0" y="283.0" text-anchor="middle">/correct</text>
+<text font-size="12" font-weight="400" fill="#0b4f3f" x="130.0" y="301.3" text-anchor="middle">仕組みで止める</text>
+<rect x="254" y="178" width="176" height="44" rx="8" fill="#fce4ee" stroke="#c2427c"/>
+<text font-size="14" font-weight="600" fill="#74173f" x="342.0" y="205.0" text-anchor="middle">1週間分を見直す</text>
+<path stroke="#6e7781" stroke-width="1.5" fill="none" d="M342 223V255" marker-end="url(#a)"/>
+<rect x="254" y="258" width="176" height="58" rx="8" fill="#dff5ee" stroke="#1f8a70"/>
+<text font-size="14" font-weight="600" fill="#0b4f3f" x="342.0" y="283.0" text-anchor="middle">/correct</text>
+<text font-size="12" font-weight="400" fill="#0b4f3f" x="342.0" y="301.3" text-anchor="middle">見落としを拾う</text>
+<text font-size="12" font-weight="400" fill="#59636e" x="554" y="204.3" text-anchor="middle">月の最初の週だけ、</text>
+<text font-size="12" font-weight="400" fill="#59636e" x="554" y="224.3" text-anchor="middle">/correctに続けて流す</text>
+<path stroke="#6e7781" stroke-width="1.5" fill="none" d="M431 287H463" marker-end="url(#a)"/>
+<rect x="466" y="258" width="176" height="58" rx="8" fill="#ece7fb" stroke="#7a5fd0"/>
+<text font-size="14" font-weight="600" fill="#41308a" x="554.0" y="283.0" text-anchor="middle">/no-prose</text>
+<text font-size="12" font-weight="400" fill="#41308a" x="554.0" y="301.3" text-anchor="middle">いらなくなった文章を消す</text>
+<rect x="142" y="374" width="400" height="44" rx="8" fill="#eceef1" stroke="#7d8590"/>
+<text font-size="14" font-weight="600" fill="#33393f" x="342.0" y="401.0" text-anchor="middle">同じ間違いが起きにくくなる</text>
+<path stroke="#6e7781" stroke-width="1.5" fill="none" d="M130 317V354H180V371" marker-end="url(#a)"/>
+<path stroke="#6e7781" stroke-width="1.5" fill="none" d="M342 317V371" marker-end="url(#a)"/>
+<path stroke="#6e7781" stroke-width="1.5" fill="none" d="M554 317V354H504V371" marker-end="url(#a)"/>
+<path stroke="#6e7781" stroke-width="1.5" fill="none" d="M141 396H14V54H27" marker-end="url(#a)"/>
+</svg>

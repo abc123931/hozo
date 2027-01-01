@@ -1,79 +1,103 @@
-# hozo：どのプロジェクトでも同じ開発の流れ
+# hozo: the same way of building in every project
 
-「ほぞ」は、木と木をぴったりつなぐための出っ張りのこと。「ほぞを固める」は、覚悟を決めること。設計を決めてから作る流れなので、この名前にしました。
-
-8体のAIエージェントが、24の手順で開発を進めるClaude Codeのプラグインです。
+A Claude Code plugin where 8 AI agents take development through 25 steps.
 
 ```
-選ぶ → 設計 → 【あなたが承認】 → 作る → 確認と点数 → 本番に入れる
+choose → design → [you approve] → build → check and score → land
 ```
 
-あなたの出番は、設計の承認だけです（困ったときは途中でも聞きます）。
+Your part is approving the design. hozo also asks when it is stuck, for example when a bug cannot be reproduced.
 
-24手順を全部並べると、こうなります。右側は担当の係と、使う道具です。
+Just ask, as in "fix this bug". You do not need a command, and you can write in any language: Claude answers in yours. Investigations that change no code, and making or evaluating skills, do not go through hozo. They use pstack.
+
+Here are all 25 steps (labels are in Japanese). The right side shows who does each step and what they use. Step 2-2, the groundwork, differs by the kind of work. [The same steps in English](skills/flow/SKILL.md#the-25-steps).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/flow-dark.svg">
-  <img src="docs/flow-light.svg" width="680" alt="開発の流れの図。選ぶ、設計、作る、確認、入れるの5つのフェーズに24の手順が並ぶ。設計で穴が見つかると2-3に戻り、点数が不合格だと3-3に戻る。2-7の設計の承認だけ、あなたがする。">
+  <img src="docs/flow-light.svg" width="680" alt="The development flow. At the entrance, work is sorted by kind. Investigations, and making or evaluating skills, skip hozo and use a pstack playbook. Development work goes through five phases and 25 steps: choose, design, build, check, land. The groundwork in 2-2 splits into bug, speed, cleanup, and new feature, and all four join again at 2-3. A hole in the design goes back to 2-4, and a failed score goes back to 3-3. Only 2-8, approving the design, is done by you.">
 </picture>
 
-点線の箱は、必要なときだけする手順です。
+Boxes with a dashed line are steps done only when needed.
 
-## 中身
+## When the same mistake happens twice
 
-- **agents/**：8体の指示文。安全を見るレビュー役Cも1枚ある
-- **skills/flow/**：24手順の流れ。`/hozo:flow` で始まる
-- **skills/setup/**：プロジェクトの設定を作る。`/hozo:setup`
-- **rules/score.md**：点数の基準
+Writing another rule does not stop a repeated mistake, so hozo puts a mechanism in its place.
 
-共通のことはこのプラグインに、プロジェクトごとの違いは各プロジェクトの `.claude/hozo.md` に書きます。直すのは1か所で済みます。
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/upkeep-dark.svg">
+  <img src="docs/upkeep-light.svg" width="680" alt="Three ways the usual 25 steps are kept healthy. On the spot: the second time the same mistake happens, /correct stops it with a mechanism. Weekly: /correct looks over the past week and catches what was missed. Monthly, in the first week only: /no-prose follows /correct and removes text that is no longer needed. All three make the same mistake less likely in the next piece of work.">
+</picture>
 
-## 入れ方
+- **On the spot:** the second time, `/correct` (from pstack) stops it with a type, a lint, a test, or a better structure.
+- **Weekly:** `/correct` looks over the past week.
+- **Monthly:** in the first week of the month, `/no-prose` (from pstack) follows and removes text that a check has replaced.
 
-### Macのターミナルで使うとき
+A plugin cannot carry a schedule. `/hozo:setup` asks whether you want the weekly and monthly runs in that project, and makes a schedule only if you say yes and nothing already does the job. What these runs want to change goes through the same flow, and nothing lands without your yes.
+
+## What is inside
+
+- **agents/**: instructions for the 8 agents, plus reviewer C, who looks at security
+- **skills/flow/**: the 25 steps. You can also start it with `/hozo:flow`
+- **skills/setup/**: makes a project's settings, with `/hozo:setup`
+- **rules/score.md**: the scoring rules
+- **hooks/**: gives Claude a short note at the start of a session, saying that work that changes code goes through hozo
+
+What is shared lives in this plugin. What differs by project goes in that project's `.claude/hozo.md`. So there is only one place to fix.
+
+## Install
+
+### In a terminal
 
 ```sh
 claude plugin install hozo --marketplace abc123931/hozo
 ```
 
-pstackも一緒に入ります。1台で1回だけです。
+pstack comes with it. Once per computer is enough.
 
-pstackを本家から直接入れてあれば、二重になるので先に外します。
+If you installed pstack straight from its own repository, remove that one first, so you do not have two.
 
 ```sh
 claude plugin uninstall pstack@pstack-claude
 ```
 
-### claude.aiのアカウントで使うとき（クラウドのセッションなど）
+### On a claude.ai account (cloud sessions and so on)
 
-アカウントごとに1回ずつします。
+Do this once per account.
 
-1. [プラグインのページ](https://claude.ai/customize/plugins)で **Add > Add marketplace** を押し、`abc123931/hozo` を入れる。
-2. **hozo** と **pstack** の両方を追加する。こちらは自動では一緒に入らない。
-3. 前に自分でアップロードしたpstackは外す。アップロードしたものは新しくならないため。
+1. On the [plugins page](https://claude.ai/customize/plugins), press **Add > Add marketplace** and enter `abc123931/hozo`.
+2. Add both **hozo** and **pstack**. Here pstack does not come along by itself.
+3. If you uploaded pstack yourself before, remove it. An uploaded copy does not update.
 
-### プロジェクトごとに1回
+### Once per project
 
-`/hozo:setup` を打つと、分かる所だけ埋まった設定ができます。「慎重に扱う所」「安全の観点」「本番への入れ方」は、自分で確かめてください。
+Type `/hozo:setup`. It makes the settings with the parts it can work out filled in. Check "Handle with care", "Security points", and "How to land" yourself.
 
-## 新しくなるしくみ
+## How it stays up to date
 
-- **claude.ai：** 自動で新しくなる。
-- **ターミナル：** 最初は自動ではない。`/plugin` の **Marketplaces** で `hozo` の自動更新をオンにする。手で更新するなら `claude plugin marketplace update hozo`、`claude plugin update hozo@hozo`、`claude plugin update pstack@hozo`。
-- **hozoを直したとき：** GitHubに入れるだけで届く。わざとバージョン番号を書いていない。
-- **pstack：** 本家の最新を読む。本家の変更がそのまま届く。
+- **claude.ai:** updates by itself.
+- **Terminal:** not automatic at first. In `/plugin`, under **Marketplaces**, turn on auto-update for `hozo`. To update by hand: `claude plugin marketplace update hozo`, `claude plugin update hozo@hozo`, `claude plugin update pstack@hozo`.
+- **When hozo is changed:** putting it on GitHub is enough. It has no version number on purpose.
+- **pstack:** read from the latest version of its own repository, so changes there arrive as they are.
 
-## まだ決まっていないこと（今は案で動く）
+## Changing hozo
 
-- 80点で合格、中-15点、小-5点
-- 「小さな修正」は設計を飛ばしてよい、という条件
-- AELや形式検証がないプロジェクトでは、その2つを「対象外」にして進めること
-- 3回続けて不合格なら、設計から見直すかを聞くこと
+- **True only for one project:** edit that project's `.claude/hozo.md`.
+- **Should change for every project:** the maintainer changes it here, in one place, tries it on samples, and then publishes it. Do not edit or push hozo from a project's session.
+- **Claude notices an improvement while working:** it shows you the text, and opens an [issue](https://github.com/abc123931/hozo/issues) here after you say yes. Issues are public, so they describe only hozo: which step, what went wrong in general words, and what to change. No project names, code, file paths, customer details, or keys.
 
-## 知っておくこと
+## Not settled yet (runs on a draft for now)
 
-- AELの決まりを変えたときは、受け入れのコミットをあなたがします。AELがそう決めています。
-- 「本番に入れるのはLanderだけ」は指示文の約束です。機械で止めるには、GitHubのブランチ保護を使ってください。
-- エージェントがさらにエージェントを呼べない環境では、まとめ役2体の仕事を、あなたと話しているClaudeが受け持ちます。
+- 80 points to pass, 15 off for a medium finding, 5 off for a minor one
+- When a "small fix" may skip the design (a bug is always reproduced first)
+- Marking AEL and formal verification as "not applicable" in projects that do not have them
+- Asking whether to rethink the design after three fails in a row
 
-pstackは Michael Denyer による移植版（MIT）で、原作は Lauren Tan（poteto）です。中身はここに写していません。
+## Good to know
+
+- With hozo installed, work that changes code goes through hozo in every project. It comes before poteto-mode, which is what pstack starts on its own.
+- To leave a project out, write "Do not use hozo" in its CLAUDE.md, or turn hozo off in `/plugin`. Installing hozo does not change your own files or pstack's settings.
+- When an AEL rule changes, you make the commit that accepts it. AEL works that way.
+- "Only Lander lands" is a promise in the instructions. To enforce it, use branch protection on GitHub.
+- Where an agent cannot start other agents, the Claude you talk to does the work of the two leads.
+
+pstack is a port by Michael Denyer (MIT). The original is by Lauren Tan (poteto). None of it is copied here.

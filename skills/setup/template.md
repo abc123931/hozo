@@ -1,43 +1,48 @@
-# hozo の設定
+# hozo settings
 
-空の欄は「まだ分からない」という意味。推測で埋めない。確かめて無かったものは「なし」と書く。鍵の値は書かない。
+An empty field means "not known yet". Do not fill it with a guess. If you checked and there is none, write "None". Never write the value of a key.
 
-## どんなプロジェクトか
-
-
-## 要望と不具合の集め場所
+## What this project is
 
 
-## 動かし方
-- 準備:
-- 起動:
-- 動いたと分かる目印:
+## Where requests and bugs come from
 
-## テストのしかた
-- テスト:
-- 型・lint:
-- 危険なライブラリの検査:
-- 鍵の検査:
-- CI の場所:
 
-## 慎重に扱う所
-ここに触る変更は「小さな修正」にせず、わざと壊す試験（4-9）もする。
-- 何を／どのファイル／間違えると何が起きる:
+## How to run
+- Before the first run:
+- Start:
+- How you can tell it works:
 
-## 安全の観点
-レビュー役Cが1つずつ確かめる。
+## How to test
+- Tests:
+- Types and lint:
+- Check for risky libraries:
+- Check for keys:
+- Where CI is:
+
+## Handle with care
+A change that touches these is never a "small fix", and gets the try-to-break-it test (4-9) too.
+- What / which files / what happens if it goes wrong:
+
+## Security points
+Reviewer C checks these one at a time.
 -
 
-## 決まりの使い方
-- 作りの決まり（AEL）:
-- 動きの決まり（形式検証）のスキル名と範囲:
+## Use of rules
+"None" here means this project does not use them, and the agents will not bring them in.
+- Structure rules (AEL):
+- Behavior rules (formal verification), skill name and what it covers:
 
-## 本番への入れ方
-- 手順:
-- 先に依頼主に確認する変更:
-- 入れたあとの確かめ方:
-- 戻し方:
+## How to land
+- Steps:
+- Changes to confirm with the user first:
+- How to check after landing:
+- How to undo:
 
-## 点数の変更
-空なら共通の基準（80点以上で合格）を使う。
+## Upkeep
+- Weekly `pstack:correct` (yes, no, or already there; where the schedule lives):
+- Monthly `pstack:no-prose` (same):
+
+## Score changes
+If empty, the shared rules apply (80 or more passes).
 

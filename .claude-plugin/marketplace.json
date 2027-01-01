@@ -1,6 +1,6 @@
 {
   "name": "hozo",
-  "description": "どのプロジェクトでも同じ開発の流れを使うためのプラグイン",
+  "description": "The same way of building in every project",
   "owner": {
     "name": "abc123931"
   },
@@ -8,7 +8,7 @@
     {
       "name": "hozo",
       "source": "./",
-      "description": "8体のエージェントと24手順の開発の流れ"
+      "description": "Development in 25 steps with 8 agents"
     },
     {
       "name": "pstack",
@@ -17,7 +17,7 @@
         "url": "https://github.com/michael-denyer/pstack-claude.git",
         "path": "plugins/pstack"
       },
-      "description": "本家 pstack-claude をそのまま読む（MIT, Michael Denyer / 原作 Lauren Tan）"
+      "description": "Reads pstack-claude as it is from its own repository (MIT, Michael Denyer; original by Lauren Tan)"
     }
   ]
 }

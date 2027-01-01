@@ -1,43 +1,43 @@
-# 点数の基準（案・数字は未決定）
+# Scoring rules (draft; the numbers are not settled)
 
-決まるまでは、この数字で進めます。プロジェクトの設定に「点数の変更」があれば、そちらを優先します。
+Use these numbers until they are settled. If the project's settings have "Score changes", those win.
 
-## 1. 先に必須4つを通す
+## 1. Four must-haves first
 
-結果は「合格」「不合格」「対象外」のどれかです。1つでも不合格なら、点数を付けずに 3-3 へ戻します。見ていないものを合格や対象外にしません。
+Each is "pass", "fail", or "not applicable". If even one fails, give no score and go back to 3-3. Never mark something you did not look at as a pass or not applicable.
 
-- **実際に動いた（4-1）:** 対象外にできない。画面がないものは、使う人と同じ呼び方で動かす。
-- **CI（4-2）:** 対象外にできない。CI がないプロジェクトでは、設定にあるテスト・型・lint を手元で全部走らせて代わりにし、全部通れば合格。設定に書かれていない検査は「未検査」と報告に書く。未検査だけなら不合格にはしない。
-- **AEL（4-3）:** `.ael/` に `.k` ファイルがなければ対象外。代わりに、レビュー役Bが仕事メモの「作りの決まり」と照らす（「小さな修正」では仕事メモがないので、これもしない）。
-- **形式検証（4-5）:** 変更が検証スキルの範囲の外で、「慎重に扱う所」にも触らなければ対象外。「慎重に扱う所」に触るのに検証スキルがなければ、2-4 か 4-4 で作る。作れないときは、理由を付けて依頼主に決めてもらう。「小さな修正」は、条件からいつも対象外になる。
+- **It works for real (4-1):** Can never be not applicable. If there is no screen, call it the way a user would. It passes when you have seen the following. Bug: with the groundwork's steps, it no longer happens. Speed: it is faster when measured the same way. Cleanup: it matches the tests or pictures from before. New feature: it does what was asked.
+- **CI (4-2):** Can never be not applicable. In a project without CI, run every test, type check, and lint in the settings locally instead. It passes if all of them pass. Report checks the settings do not list as "not checked". That alone is not a fail.
+- **AEL (4-3):** Not applicable if `.ael/` has no `.k` files. Reviewer B then checks against "Structure rules" in the memo (a small fix has no memo, so this is left out too).
+- **Formal verification (4-5):** Not applicable if the change is outside every verification skill and touches nothing under "Handle with care". If it touches such an area and there is no verification skill, make one in 2-5 or 4-4. If one cannot be made, give the reason and have the user decide. For a small fix, the conditions make this always not applicable.
 
-AEL や形式検証を入れるかどうかは依頼主が決めます。勝手に入れません。
+The user decides whether to bring in AEL or formal verification. Do not add them on your own.
 
-## 2. 100点から引く
+## 2. Take points off 100
 
-| 重さ | 引く点 | どんな指摘か | 例 |
+| Weight | Points off | What kind of finding | Example |
 | --- | --- | --- | --- |
-| 重大 | 即不合格 | 本番が壊れる、情報が漏れる、お金を間違える | 他人のデータが見える、払わずに有料の機能が使える、費用が際限なくふくらむ |
-| 中 | -15 | 条件が重なると不具合が出る | 通信が切れると画面が止まる |
-| 小 | -5 | 動きは正しいが、後で直しにくい | 同じ処理が2か所にある |
+| Critical | Fails at once | The live version breaks, data leaks, or money goes wrong | Someone else's data is visible, a paid feature works without paying, costs can grow without limit |
+| Medium | -15 | Goes wrong when certain conditions meet | The screen freezes when the connection drops |
+| Minor | -5 | Works, but will be hard to change later | The same logic is in two places |
 
-- 重さは上の説明で決める。レビュー役が付けた High や P1 などの呼び名は参考にとどめる。
-- 同じ原因の指摘は1つに数える。
-- 間違った指摘は、コードを読むか動かして間違いだと確かめ、理由を書いたときだけ外す。
-- 今回の変更より前からあった問題は引かず、報告の「残った指摘」に書く。
+- Go by the descriptions above. A reviewer's own label, such as High or P1, is only a hint.
+- Findings with the same cause count as one.
+- Drop a wrong finding only after you have read or run the code to show it is wrong, and have written why.
+- Take nothing off for a problem that was there before this change. List it under "findings that remain".
 
-## 3. 80点以上で合格
+## 3. 80 or more passes
 
-- 中1つと小1つ → 80点で合格
-- 中2つ → 70点で不合格
+- One medium and one minor: 80, pass
+- Two medium: 70, fail
 
-直したら、必須4つをもう一度通し、直した差分を別のエージェントがもう一度見ます。3回続けて不合格なら、直し続けずに設計（2-3）から見直すかを依頼主に聞きます。
+After a fix, go through the four must-haves again, and have a different agent look at the fix. After three fails in a row, stop fixing and ask the user whether to rethink the design (2-4).
 
-## 結果の書き方
+## How to write the result
 
 ```
-必須: 動いた=合格 / CI=合格 / AEL=対象外（.ael がない） / 形式検証=対象外（範囲外）
-指摘: 中1（場所と内容） 小1（場所と内容） 外した1（理由）
-点数: 80 → 合格
-見たコミット: <ハッシュ>
+Must-haves: works=pass / CI=pass / AEL=n/a (no .ael) / formal=n/a (out of scope)
+Findings: medium 1 (where and what), minor 1 (where and what), dropped 1 (why)
+Score: 80, pass
+Commit: <hash>
 ```

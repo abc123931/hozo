@@ -1,7 +1,7 @@
 {
   "name": "hozo",
-  "displayName": "hozo（8体の開発チーム）",
-  "description": "8体のエージェントで、選ぶ・設計・作る・確認・入れるの24手順を進める。プロジェクトごとの違いは .claude/hozo.md に書く。pstack が必要。",
+  "displayName": "hozo (a team of 8 agents)",
+  "description": "8 agents take work that changes code through 25 steps: choose, design, build, check, land. What differs by project goes in .claude/hozo.md. Needs pstack.",
   "author": {
     "name": "abc123931"
   },
