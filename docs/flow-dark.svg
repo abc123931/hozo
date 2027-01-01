@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="1526" viewBox="0 0 680 1526" role="img" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP','Noto Sans CJK JP','Yu Gothic',Meiryo,sans-serif">
+<title>開発の流れ（5つのフェーズ、24の手順）</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M2 1L8 5L2 9" fill="none" stroke="#9198a1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect width="680" height="1526" fill="#0d1117"/>
+<rect x="6" y="8" width="668" height="120" rx="12" fill="#161b22" stroke="#3d444d"/>
+<text x="20" y="45.0" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="start">1 選ぶ</text>
+<rect x="112" y="22" width="232" height="36" rx="8" fill="#0f3d33" stroke="#3fb797"/>
+<text x="228" y="45.0" font-size="14" font-weight="600" fill="#c9f3e6" text-anchor="middle">1-1 要望と不具合を集める</text>
+<text x="358" y="44.3" font-size="12" font-weight="400" fill="#f0f6fc" text-anchor="start">Backlog</text>
+<path d="M228 59V75" stroke="#9198a1" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<rect x="112" y="78" width="232" height="36" rx="8" fill="#0f3d33" stroke="#3fb797"/>
+<text x="228" y="101.0" font-size="14" font-weight="600" fill="#c9f3e6" text-anchor="middle">1-2 やる順番を決める</text>
+<text x="358" y="100.3" font-size="12" font-weight="400" fill="#f0f6fc" text-anchor="start">Researcher</text>
+<rect x="6" y="142" width="668" height="416" rx="12" fill="#161b22" stroke="#3d444d"/>
+<text x="20" y="179.0" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="start">2 設計</text>
+<path d="M228 115V153" stroke="#9198a1" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<rect x="112" y="156" width="232" height="36" rx="8" fill="#0f3d33" stroke="#3fb797"/>
+<text x="228" y="179.0" font-size="14" font-weight="600" fill="#c9f3e6" text-anchor="middle">2-1 目的をそろえる</text>
+<text x="358" y="178.3" font-size="12" font-weight="400" fill="#f0f6fc" text-anchor="start">Researcher</text>
+<text x="562" y="178.3" font-size="12" font-weight="400" fill="#a8b1bb" text-anchor="middle">/in-your-own-words</text>
+<path d="M228 193V209" stroke="#9198a1" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<rect x="112" y="212" width="232" height="36" rx="8" fill="#0f3d33" stroke="#3fb797"/>
+<text x="228" y="235.0" font-size="14" font-weight="600" fill="#c9f3e6" text-anchor="middle">2-2 案を2〜3個試す</text>
+<text x="358" y="234.3" font-size="12" font-weight="400" fill="#f0f6fc" text-anchor="start">Research</text>
+<text x="562" y="234.3" font-size="12" font-weight="400" fill="#a8b1bb" text-anchor="middle">/arena</text>
+<path d="M228 249V265" stroke="#9198a1" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<rect x="112" y="268" width="232" height="36" rx="8" fill="#0f3d33" stroke="#3fb797"/>
+<text x="228" y="291.0" font-size="14" font-weight="600" fill="#c9f3e6" text-anchor="middle">2-3 1つに絞って形にする</text>
+<text x="358" y="290.3" font-size="12" font-weight="400" fill="#f0f6fc" text-anchor="start">Research</text>
+<text x="562" y="290.3" font-size="12" font-weight="400" fill="#a8b1bb" text-anchor="middle">/architect</text>
+<path d="M228 305V321" stroke="#9198a1" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<rect x="112" y="324" width="232" height="52" rx="8" fill="#2b3138" stroke="#9198a1" stroke-dasharray="5 4"/>
+<text x="228" y="347.0" font-size="14" font-weight="600" fill="#e3e7ec" text-anchor="middle">2-4 検証スキルがなければ作る</text>
+<text x="228" y="365.3" font-size="12" font-weight="400" fill="#e3e7ec" text-anchor="middle">/create-formal-verification-skill</text>
+<text x="358" y="354.3" font-size="12" font-weight="400" fill="#f0f6fc" text-anchor="start">Formalizer</text>
+<text x="562" y="354.3" font-size="12" font-weight="400" fill="#a8b1bb" text-anchor="middle">今ある機能のときだけ</text>
+<path d="M228 377V393" stroke="#9198a1" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<rect x="112" y="396" width="232" height="36" rx="8" fill="#0f3d33" stroke="#3fb797"/>
+<text x="228" y="419.0" font-size="14" font-weight="600" fill="#c9f3e6" text-anchor="middle">2-5 動きの決まりで穴を探す</text>
+<text x="358" y="418.3" font-size="12" font-weight="400" fill="#f0f6fc" text-anchor="start">Formalizer</text>
+<rect x="462" y="401" width="200" height="26" rx="13" fill="#332763" stroke="#a48cf0"/>
+<text x="562" y="418.3" font-size="12" font-weight="400" fill="#e9e2ff" text-anchor="middle">TLA+</text>
+<path d="M228 433V449" stroke="#9198a1" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<rect x="112" y="452" width="232" height="36" rx="8" fill="#0f3d33" stroke="#3fb797"/>
+<text x="228" y="475.0" font-size="14" font-weight="600" fill="#c9f3e6" text-anchor="middle">2-6 作りの決まりを書く</text>
+<text x="358" y="474.3" font-size="12" font-weight="400" fill="#f0f6fc" text-anchor="start">Formalizer</text>
+<rect x="462" y="457" width="200" height="26" rx="13" fill="#4a3305" stroke="#dca63a"/>
+<text x="562" y="474.3" font-size="12" font-weight="400" fill="#ffebc2" text-anchor="middle">AEL</text>
+<path d="M228 489V505" stroke="#9198a1" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<rect x="112" y="508" width="232" height="36" rx="8" fill="#56230f" stroke="#ee8a66"/>
+<text x="228" y="531.0" font-size="14" font-weight="600" fill="#ffe0d4" text-anchor="middle">2-7 設計を承認する</text>
+<text x="358" y="530.3" font-size="12" font-weight="400" fill="#f0f6fc" text-anchor="start">あなた</text>
+<rect x="6" y="572" width="668" height="176" rx="12" fill="#161b22" stroke="#3d444d"/>
+<text x="20" y="609.0" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="start">3 作る</text>
+<path d="M228 545V583" stroke="#9198a1" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<rect x="112" y="586" width="232" height="36" rx="8" fill="#0f3d33" stroke="#3fb797"/>
+<text x="228" y="609.0" font-size="14" font-weight="600" fill="#c9f3e6" text-anchor="middle">3-1 仕事を割り振る</text>
+<text x="358" y="608.3" font-size="12" font-weight="400" fill="#f0f6fc" text-anchor="start">Eng. Manager</text>
+<path d="M228 623V639" stroke="#9198a1" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<rect x="112" y="642" width="232" height="36" rx="8" fill="#0f3d33" stroke="#3fb797"/>
+<text x="228" y="665.0" font-size="14" font-weight="600" fill="#c9f3e6" text-anchor="middle">3-2 作りの決まりを読む</text>
+<text x="358" y="664.3" font-size="12" font-weight="400" fill="#f0f6fc" text-anchor="start">Executor</text>
+<rect x="462" y="647" width="200" height="26" rx="13" fill="#4a3305" stroke="#dca63a"/>
+<text x="562" y="664.3" font-size="12" font-weight="400" fill="#ffebc2" text-anchor="middle">AEL（ael contract）</text>
+<path d="M228 679V695" stroke="#9198a1" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<rect x="112" y="698" width="232" height="36" rx="8" fill="#0f3d33" stroke="#3fb797"/>
+<text x="228" y="721.0" font-size="14" font-weight="600" fill="#c9f3e6" text-anchor="middle">3-3 コードを書く</text>
+<text x="358" y="720.3" font-size="12" font-weight="400" fill="#f0f6fc" text-anchor="start">Executor</text>
+<text x="562" y="720.3" font-size="12" font-weight="400" fill="#a8b1bb" text-anchor="middle">速さの件はPerf Demon</text>
+<rect x="6" y="762" width="668" height="616" rx="12" fill="#161b22" stroke="#3d444d"/>
+<text x="20" y="799.0" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="start">4 確認</text>
+<path d="M228 735V773" stroke="#9198a1" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<rect x="112" y="776" width="232" height="36" rx="8" fill="#0f3d33" stroke="#3fb797"/>
+<text x="228" y="799.0" font-size="14" font-weight="600" fill="#c9f3e6" text-anchor="middle">4-1 実際に動かす</text>
+<text x="358" y="798.3" font-size="12" font-weight="400" fill="#f0f6fc" text-anchor="start">Executor</text>
+<text x="562" y="798.3" font-size="12" font-weight="400" fill="#a8b1bb" text-anchor="middle">動作確認スキル</text>
+<path d="M228 813V829" stroke="#9198a1" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<rect x="112" y="832" width="232" height="36" rx="8" fill="#0f3d33" stroke="#3fb797"/>
+<text x="228" y="855.0" font-size="14" font-weight="600" fill="#c9f3e6" text-anchor="middle">4-2 機械でまとめて検査</text>
+<text x="358" y="854.3" font-size="12" font-weight="400" fill="#f0f6fc" text-anchor="start">CI</text>
+<text x="562" y="854.3" font-size="12" font-weight="400" fill="#a8b1bb" text-anchor="middle">テスト・ライブラリ・鍵</text>
+<path d="M228 869V885" stroke="#9198a1" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<rect x="112" y="888" width="232" height="36" rx="8" fill="#0f3d33" stroke="#3fb797"/>
+<text x="228" y="911.0" font-size="14" font-weight="600" fill="#c9f3e6" text-anchor="middle">4-3 作りの決まりと照らす</text>
+<text x="358" y="910.3" font-size="12" font-weight="400" fill="#f0f6fc" text-anchor="start">Executor</text>
+<rect x="462" y="893" width="200" height="26" rx="13" fill="#4a3305" stroke="#dca63a"/>
+<text x="562" y="910.3" font-size="12" font-weight="400" fill="#ffebc2" text-anchor="middle">AEL（ael check）</text>
+<path d="M228 925V941" stroke="#9198a1" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<rect x="112" y="944" width="232" height="52" rx="8" fill="#2b3138" stroke="#9198a1" stroke-dasharray="5 4"/>
+<text x="228" y="967.0" font-size="14" font-weight="600" fill="#e3e7ec" text-anchor="middle">4-4 検証スキルがなければ作る</text>
+<text x="228" y="985.3" font-size="12" font-weight="400" fill="#e3e7ec" text-anchor="middle">/create-formal-verification-skill</text>
+<text x="358" y="974.3" font-size="12" font-weight="400" fill="#f0f6fc" text-anchor="start">Formalizer</text>
+<text x="562" y="974.3" font-size="12" font-weight="400" fill="#a8b1bb" text-anchor="middle">新しい機能のときだけ</text>
+<path d="M228 997V1013" stroke="#9198a1" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<rect x="112" y="1016" width="232" height="36" rx="8" fill="#0f3d33" stroke="#3fb797"/>
+<text x="228" y="1039.0" font-size="14" font-weight="600" fill="#c9f3e6" text-anchor="middle">4-5 動きの決まりと照らす</text>
+<text x="358" y="1038.3" font-size="12" font-weight="400" fill="#f0f6fc" text-anchor="start">Formalizer</text>
+<rect x="462" y="1021" width="200" height="26" rx="13" fill="#332763" stroke="#a48cf0"/>
+<text x="562" y="1038.3" font-size="12" font-weight="400" fill="#e9e2ff" text-anchor="middle">検証スキル（TLA+など）</text>
+<path d="M228 1053V1069" stroke="#9198a1" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<rect x="112" y="1072" width="232" height="36" rx="8" fill="#12345a" stroke="#5ea2ea"/>
+<text x="228" y="1095.0" font-size="14" font-weight="600" fill="#d6e8fc" text-anchor="middle">4-6 不具合を探す</text>
+<text x="358" y="1094.3" font-size="12" font-weight="400" fill="#f0f6fc" text-anchor="start">レビュー役A</text>
+<text x="562" y="1094.3" font-size="12" font-weight="400" fill="#a8b1bb" text-anchor="middle">/thermos</text>
+<path d="M228 1109V1125" stroke="#9198a1" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<rect x="112" y="1128" width="232" height="36" rx="8" fill="#12345a" stroke="#5ea2ea"/>
+<text x="228" y="1151.0" font-size="14" font-weight="600" fill="#d6e8fc" text-anchor="middle">4-7 コードの作りを見る</text>
+<text x="358" y="1150.3" font-size="12" font-weight="400" fill="#f0f6fc" text-anchor="start">レビュー役B</text>
+<text x="562" y="1150.3" font-size="12" font-weight="400" fill="#a8b1bb" text-anchor="middle">/thermos</text>
+<path d="M228 1165V1181" stroke="#9198a1" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<rect x="112" y="1184" width="232" height="52" rx="8" fill="#12345a" stroke="#5ea2ea" stroke-dasharray="5 4"/>
+<text x="228" y="1207.0" font-size="14" font-weight="600" fill="#d6e8fc" text-anchor="middle">4-8 安全の穴を探す</text>
+<text x="228" y="1225.3" font-size="12" font-weight="400" fill="#d6e8fc" text-anchor="middle">/security-review</text>
+<text x="358" y="1214.3" font-size="12" font-weight="400" fill="#f0f6fc" text-anchor="start">レビュー役C</text>
+<text x="562" y="1214.3" font-size="12" font-weight="400" fill="#a8b1bb" text-anchor="middle">料金・個人情報などのとき</text>
+<path d="M228 1237V1253" stroke="#9198a1" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<rect x="112" y="1256" width="232" height="52" rx="8" fill="#2b3138" stroke="#9198a1" stroke-dasharray="5 4"/>
+<text x="228" y="1279.0" font-size="14" font-weight="600" fill="#e3e7ec" text-anchor="middle">4-9 わざと壊せるか試す</text>
+<text x="228" y="1297.3" font-size="12" font-weight="400" fill="#e3e7ec" text-anchor="middle">/interrogate</text>
+<text x="358" y="1286.3" font-size="12" font-weight="400" fill="#f0f6fc" text-anchor="start">別のモデル4体</text>
+<text x="562" y="1286.3" font-size="12" font-weight="400" fill="#a8b1bb" text-anchor="middle">料金など大事な変更だけ</text>
+<path d="M228 1309V1325" stroke="#9198a1" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<rect x="112" y="1328" width="232" height="36" rx="8" fill="#0f3d33" stroke="#3fb797"/>
+<text x="228" y="1351.0" font-size="14" font-weight="600" fill="#c9f3e6" text-anchor="middle">4-10 まとめて点数を付ける</text>
+<text x="358" y="1350.3" font-size="12" font-weight="400" fill="#f0f6fc" text-anchor="start">Eng. Manager</text>
+<text x="562" y="1350.3" font-size="12" font-weight="400" fill="#a8b1bb" text-anchor="middle">重大0件・80点以上で合格</text>
+<rect x="6" y="1392" width="668" height="120" rx="12" fill="#161b22" stroke="#3d444d"/>
+<text x="20" y="1429.0" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="start">5 入れる</text>
+<path d="M228 1365V1403" stroke="#9198a1" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<rect x="112" y="1406" width="232" height="36" rx="8" fill="#0f3d33" stroke="#3fb797"/>
+<text x="228" y="1429.0" font-size="14" font-weight="600" fill="#c9f3e6" text-anchor="middle">5-1 全部合格か見る</text>
+<text x="358" y="1428.3" font-size="12" font-weight="400" fill="#f0f6fc" text-anchor="start">Lander</text>
+<path d="M228 1443V1459" stroke="#9198a1" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<rect x="112" y="1462" width="232" height="36" rx="8" fill="#0f3d33" stroke="#3fb797"/>
+<text x="228" y="1485.0" font-size="14" font-weight="600" fill="#c9f3e6" text-anchor="middle">5-2 本番に入れる</text>
+<text x="358" y="1484.3" font-size="12" font-weight="400" fill="#f0f6fc" text-anchor="start">Lander</text>
+<path d="M110 414H98V286H108" stroke="#9198a1" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<text x="92" y="400.3" font-size="12" font-weight="400" fill="#a8b1bb" text-anchor="end">穴あり</text>
+<path d="M110 1346H98V716H108" stroke="#9198a1" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<text x="92" y="1332.3" font-size="12" font-weight="400" fill="#a8b1bb" text-anchor="end">不合格</text>
+</svg>
